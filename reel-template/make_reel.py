@@ -81,7 +81,7 @@ def main():
         start = max(0.0, min(start, max(0.0, length - take)))
         seg = os.path.join(tmp, f"s{i:02d}.mp4")
         vf = (f"scale={W}:{BAND_H}:force_original_aspect_ratio=increase,crop={W}:{BAND_H},"
-              f"fps={FPS},setsar=1,format=yuv420p,tpad=stop_mode=clone:stop_duration={take}")
+              f"fps={FPS},setsar=1,eq=saturation=0.82:contrast=1.06:brightness=-0.035:gamma=0.95,vignette=PI/5,format=yuv420p,tpad=stop_mode=clone:stop_duration={take}")
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-i", path, "-t", f"{take:.3f}",
              "-vf", vf, "-an", "-c:v", "libx264", "-preset", "fast", "-crf", "14", seg])
         seg_files.append(seg)
