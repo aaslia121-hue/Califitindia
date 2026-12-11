@@ -1,0 +1,49 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg:*)",
+      "Bash(ffprobe:*)",
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(mv:*)",
+      "Bash(sed:*)",
+      "Bash(wc:*)",
+      "Bash(zip:*)",
+      "Bash(unzip:*)",
+      "Bash(fc-list:*)",
+      "Bash(fc-cache:*)",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "SendUserFile",
+      "mcp__Google_Drive__search_files",
+      "mcp__Google_Drive__get_file_metadata",
+      "mcp__Google_Drive__download_file_content",
+      "mcp__Google_Drive__read_file_content",
+      "mcp__vidIQ__vidiq_keyword_research",
+      "mcp__vidIQ__vidiq_outliers",
+      "mcp__vidIQ__vidiq_trending_videos",
+      "mcp__vidIQ__vidiq_channel_analytics",
+      "mcp__vidIQ__vidiq_user_videos"
+    ],
+    "ask": [
+      "mcp__vidIQ__vidiq_video_upload",
+      "mcp__vidIQ__vidiq_update_video",
+      "mcp__vidIQ__vidiq_social_post_publish",
+      "mcp__vidIQ__vidiq_instagram_publish_reel",
+      "mcp__Google_Drive__update_file",
+      "mcp__Google_Drive__create_file"
+    ]
+  }
+}
