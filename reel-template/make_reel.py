@@ -50,7 +50,7 @@ def main():
     ap.add_argument("clips", nargs="+")
     ap.add_argument("--line1", default="Agar mai ek din ke liye tumhara hojau..")
     ap.add_argument("--line2", default="To kya karogi?")
-    ap.add_argument("--handle", default="@yourhandle")
+    ap.add_argument("--handle", default="@califitcoach")
     ap.add_argument("--audio", help="music file (or a video to take the sound from)")
     ap.add_argument("--audio-start", type=float, default=0.0)
     ap.add_argument("-o", "--out", default="reel.mp4")
